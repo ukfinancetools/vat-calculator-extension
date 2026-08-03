@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1a2233; background: #fff; }
+.wrap { width: 300px; padding: 14px 16px 16px; }
+header { margin-bottom: 12px; }
+h1 { font-size: 16px; font-weight: 700; color: #1D4FD8; }
+.brand { font-size: 11px; color: #6b7280; letter-spacing: .02em; }
+.modes { display: flex; gap: 6px; margin-bottom: 12px; }
+.mode { flex: 1; padding: 8px 0; font-size: 13px; font-weight: 600; border: 1px solid #d1d5db; background: #f9fafb; color: #374151; border-radius: 8px; cursor: pointer; }
+.mode.active { background: #1D4FD8; border-color: #1D4FD8; color: #fff; }
+.fld { display: block; margin-bottom: 12px; }
+.fld span { display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 4px; }
+#amount { width: 100%; padding: 9px 10px; font-size: 16px; border: 1px solid #d1d5db; border-radius: 8px; }
+#amount:focus, #custom-rate:focus { outline: 2px solid #1D4FD8; outline-offset: 0; border-color: #1D4FD8; }
+.rates { margin-bottom: 12px; }
+.rates-label { display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 6px; }
+.rate-opts { display: flex; flex-wrap: wrap; gap: 8px 12px; font-size: 13px; color: #374151; }
+.rate-opts label { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; }
+.custom input[type=number] { width: 54px; padding: 3px 5px; font-size: 12px; border: 1px solid #d1d5db; border-radius: 6px; }
+.results { border: 1px solid #e5e7eb; border-radius: 10px; overflow: hidden; margin-bottom: 10px; }
+.row { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; font-size: 13px; }
+.row span { color: #6b7280; }
+.row strong { font-variant-numeric: tabular-nums; font-size: 14px; }
+.row.vat { background: #f9fafb; border-top: 1px solid #f1f2f4; border-bottom: 1px solid #f1f2f4; }
+.row.total strong { color: #1D4FD8; font-size: 16px; }
+.hint { font-size: 11px; color: #6b7280; line-height: 1.4; margin-bottom: 12px; }
+footer a { font-size: 12px; font-weight: 600; color: #1D4FD8; text-decoration: none; }
+footer a:hover { text-decoration: underline; }

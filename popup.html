@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>UK VAT Calculator</h1>
+      <p class="brand">UK Finance Tools</p>
+    </header>
+
+    <div class="modes" role="tablist">
+      <button id="mode-add" class="mode active" type="button">Add VAT</button>
+      <button id="mode-remove" class="mode" type="button">Remove VAT</button>
+    </div>
+
+    <label class="fld">
+      <span id="amount-label">Net amount (&pound;)</span>
+      <input id="amount" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0.00" autofocus>
+    </label>
+
+    <div class="rates">
+      <span class="rates-label">VAT rate</span>
+      <div class="rate-opts">
+        <label><input type="radio" name="rate" value="0.20" checked> 20%</label>
+        <label><input type="radio" name="rate" value="0.05"> 5%</label>
+        <label><input type="radio" name="rate" value="0"> 0%</label>
+        <label class="custom"><input type="radio" name="rate" value="custom"> <input id="custom-rate" type="number" min="0" max="100" step="0.1" placeholder="Custom" disabled>%</label>
+      </div>
+    </div>
+
+    <div class="results" id="results">
+      <div class="row"><span>Net</span><strong id="r-net">&pound;0.00</strong></div>
+      <div class="row vat"><span>VAT</span><strong id="r-vat">&pound;0.00</strong></div>
+      <div class="row total"><span>Gross</span><strong id="r-gross">&pound;0.00</strong></div>
+    </div>
+
+    <p class="hint" id="hint">At 20%, the VAT inside a gross price is one-sixth of it.</p>
+
+    <footer>
+      <a id="site-link" href="https://www.ukfinancetools.co.uk/calculators/vat-calculator.php" target="_blank" rel="noopener">Full calculator, Flat Rate Scheme &amp; the &pound;90k threshold &rarr;</a>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
