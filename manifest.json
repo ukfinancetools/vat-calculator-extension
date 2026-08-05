@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "UK VAT Calculator - by UK Finance Tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Add or remove UK VAT instantly (20%, 5%, 0% or custom). Shows net, VAT and gross, plus the 1/6 shortcut. No sign-up, works offline.",
   "icons": {
     "16": "icons/icon16.png",
