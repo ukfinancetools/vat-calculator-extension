@@ -55,7 +55,7 @@ function setMode(next) {
   const isAdd = mode === "add";
   el("mode-add").classList.toggle("active", isAdd);
   el("mode-remove").classList.toggle("active", !isAdd);
-  el("amount-label").innerHTML = isAdd ? "Net amount (£)" : "Gross amount (£)";
+  el("amount-label").textContent = isAdd ? "Net amount (£)" : "Gross amount (£)";
   render();
 }
 
